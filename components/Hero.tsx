@@ -43,175 +43,148 @@ export default function Hero() {
 
       <div className="absolute -right-32 bottom-0 w-[450px] h-[450px] rounded-full bg-blue-600/20 blur-[150px]" />
 
-      <div className="max-w-7xl mx-auto px-6 w-full">
+     <div className="max-w-[1400px] mx-auto w-full px-12 lg:px-24 xl:px-32">
 
         <div className="grid lg:grid-cols-2 gap-24 items-center">
 
           {/* LEFT SIDE */}
 
           <motion.div
-            initial={{ opacity: 0, x: -80 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.9 }}
-            className="z-20 flex flex-col"
-          >
+  initial={{ opacity: 0, x: -80 }}
+  animate={{ opacity: 1, x: 0 }}
+  transition={{ duration: 0.9 }}
+  className="z-20 flex flex-col pl-4 md:pl-8 lg:pl-12"
+>
 
-            {/* Greeting */}
+  {/* Greeting */}
 
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.2 }}
-              className="inline-flex w-fit items-center gap-2"
-            >
-              <span className="text-purple-300 font-medium">
-                 Hello, I'm
-              </span>
-            </motion.div>
+  <motion.div
+    initial={{ opacity: 0 }}
+    animate={{ opacity: 1 }}
+    transition={{ delay: 0.2 }}
+    className="inline-flex w-fit items-center gap-2"
+  >
+    <span className="text-xl text-purple-300 font-semibold">
+         Hello, I'm
+    </span>
+  </motion.div>
 
-            {/* Name */}
+  {/* Name */}
 
-            <motion.h1
-              initial={{ opacity: 0, y: 40 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.3 }}
-              className="mt-10 leading-tight"
-            >
-              <span className="block text-6xl md:text-8xl font-black bg-gradient-to-r from-white via-purple-300 to-blue-300 bg-clip-text text-transparent">
-                Mohd Atib
-              </span>
+  <motion.h1
+    initial={{ opacity: 2, y: 40 }}
+    animate={{ opacity: 2, y: 3 }}
+    transition={{ delay: 0.3 }}
+    className="mt-7 leading-[0.9]"
+  >
+    <span className="block text-6xl md:text-7xl font-black bg-gradient-to-r from-white via-purple-300 to-blue-300 bg-clip-text text-transparent">
+        Mohd Atib
+    </span>
 
-              <span className="block mt-4 text-6xl md:text-8xl font-black bg-gradient-to-r from-purple-500 via-pink-500 to-blue-500 bg-clip-text text-transparent">
-                Siddiqui
-              </span>
-            </motion.h1>
+    <span className="block mt-3 text-6xl md:text-8xl font-black bg-gradient-to-r from-purple-500 via-pink-500 to-blue-500 bg-clip-text text-transparent">
+       Siddiqui
+    </span>
+  </motion.h1>
 
-            {/* Role */}
+  {/* Role */}
 
-            <motion.h2
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.5 }}
-              className="mt-10 text-3xl md:text-4xl font-bold text-white"
-            >
-              Software Engineer • AI Enthusiast
-            </motion.h2>
+  <motion.h2
+    initial={{ opacity: 0 }}
+    animate={{ opacity: 1 }}
+    transition={{ delay: 0.5 }}
+    className="mt-10 text-3xl md:text-4xl font-bold"
+  >
+    <span className="bg-gradient-to-r from-purple-400 via-pink-400 to-blue-400 bg-clip-text text-transparent">
+      Software Engineer • AI Enthusiast • Full Stack Developer
+    </span>
+  </motion.h2>
 
-            {/* Description */}
+  {/* Description */}
 
-            <motion.p
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.7 }}
-              className="mt-8 max-w-2xl text-lg leading-10 text-slate-300"
-            >
-              Passionate about building modern web applications,
-              solving real-world problems with Artificial Intelligence,
-              and developing scalable software solutions.
+  <motion.p
+    initial={{ opacity: 0 }}
+    animate={{ opacity: 1 }}
+    transition={{ delay: 0.7 }}
+    className="mt-8 max-w-2xl text-lg leading-9 text-slate-300"
+  >
+    Passionate about building modern web applications, solving
+    real-world problems using Artificial Intelligence, and developing
+    scalable software solutions.
 
-              <br />
-              <br />
+    <br />
+    <br />
 
-              I enjoy transforming innovative ideas into meaningful
-              digital experiences through clean code, thoughtful design,
-              and continuous learning.
-            </motion.p>
+    I enjoy transforming innovative ideas into meaningful digital
+    experiences through clean code, thoughtful design, and continuous
+    learning.
+  </motion.p>
 
-            {/* Buttons */}
+  {/* Social Icons */}
 
-           
-            {/* ---------- Continue in Part 1B ---------- */}
-                        {/* Social Icons */}
+  <div className="flex flex-wrap gap-6 mt-14">
 
-            <div className="flex flex-wrap gap-6 mt-16">
+    {socialLinks.map((item, index) => (
 
-              {socialLinks.map((item, index) => (
+      <motion.a
+        key={index}
+        href={item.href}
+        target="_blank"
+        rel="noopener noreferrer"
+        whileHover={{
+          y: -8,
+          scale: 1.1,
+        }}
+        whileTap={{
+          scale: 0.95,
+        }}
+        className={`w-14 h-14 rounded-full border border-white/10 bg-white/5 backdrop-blur-xl flex items-center justify-center text-2xl text-gray-300 ${item.color} hover:border-purple-500 hover:shadow-[0_0_30px_rgba(124,58,237,.4)] transition-all duration-300`}
+      >
+        {item.icon}
+      </motion.a>
 
-                <motion.a
-                  key={index}
-                  href={item.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  whileHover={{
-                    y: -8,
-                    scale: 1.1,
-                  }}
-                  whileTap={{
-                    scale: 0.95,
-                  }}
-                  className={`w-14 h-14 rounded-full border border-white/10 bg-white/5 backdrop-blur-xl flex items-center justify-center text-2xl text-gray-300 ${item.color} hover:border-purple-500 hover:shadow-[0_0_30px_rgba(124,58,237,.4)] transition-all duration-300`}
-                >
-                  {item.icon}
-                </motion.a>
+    ))}
 
-              ))}
+  </div>
 
-            </div>
+  {/* Stats */}
 
-            {/* Stats */}
+  <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-16">
 
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-20">
+    <motion.div
+      whileHover={{ y: -5 }}
+      className="rounded-2xl bg-white/5 backdrop-blur-xl border border-white/10 p-6 text-center"
+    >
+      <h3 className="text-3xl font-bold text-purple-400">5+</h3>
+      <p className="mt-2 text-gray-400">Projects</p>
+    </motion.div>
 
-              <motion.div
-                whileHover={{ y: -5 }}
-                className="rounded-2xl bg-white/5 backdrop-blur-xl border border-white/10 p-6 text-center"
-              >
-                <h3 className="text-3xl font-bold text-purple-400">
-                  5+
-                </h3>
+    <motion.div
+      whileHover={{ y: -5 }}
+      className="rounded-2xl bg-white/5 backdrop-blur-xl border border-white/10 p-6 text-center"
+    >
+      <h3 className="text-3xl font-bold text-blue-400">2+</h3>
+      <p className="mt-2 text-gray-400">Years Learning</p>
+    </motion.div>
 
-                <p className="text-gray-400 mt-2">
-                  Projects
-                </p>
+    <motion.div
+      whileHover={{ y: -5 }}
+      className="rounded-2xl bg-white/5 backdrop-blur-xl border border-white/10 p-6 text-center"
+    >
+      <h3 className="text-3xl font-bold text-pink-400">10+</h3>
+      <p className="mt-2 text-gray-400">Technologies</p>
+    </motion.div>
 
-              </motion.div>
+    <motion.div
+      whileHover={{ y: -5 }}
+      className="rounded-2xl bg-white/5 backdrop-blur-xl border border-white/10 p-6 text-center"
+    >
+      <h3 className="text-3xl font-bold text-green-400">Open</h3>
+      <p className="mt-2 text-gray-400">For Internship</p>
+    </motion.div>
 
-              <motion.div
-                whileHover={{ y: -5 }}
-                className="rounded-2xl bg-white/5 backdrop-blur-xl border border-white/10 p-6 text-center"
-              >
-                <h3 className="text-3xl font-bold text-blue-400">
-                  2+
-                </h3>
+  </div>
 
-                <p className="text-gray-400 mt-2">
-                  Years Learning
-                </p>
-
-              </motion.div>
-
-              <motion.div
-                whileHover={{ y: -5 }}
-                className="rounded-2xl bg-white/5 backdrop-blur-xl border border-white/10 p-6 text-center"
-              >
-                <h3 className="text-3xl font-bold text-pink-400">
-                  10+
-                </h3>
-
-                <p className="text-gray-400 mt-2">
-                  Technologies
-                </p>
-
-              </motion.div>
-
-              <motion.div
-                whileHover={{ y: -5 }}
-                className="rounded-2xl bg-white/5 backdrop-blur-xl border border-white/10 p-6 text-center"
-              >
-                <h3 className="text-3xl font-bold text-green-400">
-                  Open
-                </h3>
-
-                <p className="text-gray-400 mt-2">
-                  For Internship
-                </p>
-
-              </motion.div>
-
-            </div>
-
-          </motion.div>
-
+</motion.div>
           {/* ================= RIGHT SIDE ================= */}
 
           <motion.div

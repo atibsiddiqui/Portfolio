@@ -73,7 +73,8 @@ const projects = [
   title: "Age Calculator",
   category: "Web Development",
 
-  image: "/projects/agecalculator.png",
+  image: "/projects/age calculator.png",
+  
 
   description:
     "A responsive web application that calculates a user's exact age in years, months, and days based on their date of birth. The project features a clean user interface, real-time validation, and accurate date calculations using JavaScript.",

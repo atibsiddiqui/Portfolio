@@ -7,7 +7,7 @@ const achievements = [
   {
     title: "Coca-Cola Sponsorship",
     organization: "Coca-Cola",
-    image: "/achievements/cocacola.png",
+    image: "/achievments/cocacola.png",
 
     description:
       "Successfully secured sponsorship from Coca-Cola for college events by communicating with company representatives, preparing sponsorship proposals, and managing sponsor relations.",
